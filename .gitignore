@@ -1,0 +1,22 @@
+# Claude Code
+.claude/
+
+# Binary
+md2g
+
+# Go build cache
+*.test
+*.out
+
+# Dependency vendor directory (if used)
+vendor/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
